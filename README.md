@@ -59,6 +59,7 @@ Each entry page links only to content in its own language. All Markdown files ar
 │   │   ├── data_correction.yml
 │   │   └── suggestion.yml
 │   └── workflows/
+│       ├── block-local-review-export.yml
 │       └── update-copyright-year.yml
 ├── _layouts/
 │   └── default.html
@@ -204,6 +205,8 @@ For an optional minimal GitHub Pages build, the repository includes `jekyll-opti
 The original Legal and Help Center templates, layouts, stylesheets, scripts, and original text in this repository are licensed under the MIT License in [LICENSE](LICENSE), unless a file indicates otherwise. The full MIT and Apache License 2.0 texts are also reproduced in the three `legal/licenses-and-data.*.md` files.
 
 The copyright year is updated automatically each 1 January by [`.github/workflows/update-copyright-year.yml`](.github/workflows/update-copyright-year.yml), which can also be run manually from GitHub Actions.
+
+The local-only review export `review/all-policies-plain.md` is ignored by Git. The required check in [`.github/workflows/block-local-review-export.yml`](.github/workflows/block-local-review-export.yml) rejects any pull request that tries to add, modify, or delete that file.
 
 Copyright 2026 OneDirect
 
