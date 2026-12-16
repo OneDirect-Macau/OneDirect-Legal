@@ -390,4 +390,8 @@ The English (`.en.md`) and Portuguese (`.pt.md`) versions of this Help Center an
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️ Back to top](#) · Made with 💚 by Macauers
+
 </div>

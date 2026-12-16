@@ -425,4 +425,8 @@ O prestador de email ou reencaminhamento pode conservar os seus próprios regist
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️ Voltar ao topo](#) · Feito com 💚 por macaenses
+
 </div>

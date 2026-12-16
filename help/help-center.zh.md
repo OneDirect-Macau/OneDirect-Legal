@@ -390,4 +390,8 @@ GitHub Issue 是 OneDirect 的公開意見追蹤渠道。所有內容均可由�
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️返回最頂](#) · 由澳門人用💚製作
+
 </div>

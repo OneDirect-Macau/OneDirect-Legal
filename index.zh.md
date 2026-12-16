@@ -85,4 +85,8 @@ OneDirect 將公共巴士、澳門輕軌及步行資訊整合為獨立的導航�
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️返回最頂](#) · 由澳門人用💚製作
+
 </div>

@@ -390,4 +390,8 @@ As versões inglesa (`.en.md`) e portuguesa (`.pt.md`) deste Centro de Ajuda e d
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️ Voltar ao topo](#) · Feito com 💚 por macaenses
+
 </div>

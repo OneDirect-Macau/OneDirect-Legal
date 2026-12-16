@@ -386,4 +386,8 @@ Esta indemnização não se aplica na medida em que a reclamação decorra de at
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️ Voltar ao topo](#) · Feito com 💚 por macaenses
+
 </div>

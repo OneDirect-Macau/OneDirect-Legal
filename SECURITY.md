@@ -43,8 +43,6 @@ OneDirect will review reports in good faith, assess severity and impact, take pr
 
 Use [privacy@onedirect.com](mailto:privacy@onedirect.com) for personal-data breaches, privacy requests, or accidental disclosure of personal data; [legal@onedirect.com](mailto:legal@onedirect.com) for formal legal notices, copyright matters, licensing, and transport-agency compliance; [support@onedirect.com](mailto:support@onedirect.com) for general user support or private matters unsuitable for public Issues; and [github@onedirect.com](mailto:github@onedirect.com) for OneDirect-Macau GitHub Organization administration, billing and CI/CD notifications, and Code of Conduct reports.
 
-<p align="center"><a href="#top">Back to top</a></p>
-
 <hr>
 
 <a id="portugues"></a>
@@ -111,4 +109,6 @@ OneDirect 將本於善意審視報告、評估嚴重程度及影響、在需要�
 
 個人資料外洩、私隱要求或不慎披露個人資料，請聯絡 [privacy@onedirect.com](mailto:privacy@onedirect.com)；正式法律通知、版權、許可及交通機構合規聯絡，請發送至 [legal@onedirect.com](mailto:legal@onedirect.com)；一般使用者支援或不便公開張貼於 Issue 的私人事項，請聯絡 [support@onedirect.com](mailto:support@onedirect.com)；OneDirect-Macau GitHub 組織管理、帳單及 CI/CD 通知、社群行為準則舉報，請聯絡 [github@onedirect.com](mailto:github@onedirect.com)。
 
-<p align="center"><a href="#top">Back to top</a></p>
+Copyright 2026 OneDirect
+
+[⬆️ Back to top](#) · Made with 💚 by Macauers

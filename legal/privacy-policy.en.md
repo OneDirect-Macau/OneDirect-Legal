@@ -425,4 +425,8 @@ The email or forwarding provider may keep its own delivery, security, anti-abuse
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️ Back to top](#) · Made with 💚 by Macauers
+
 </div>

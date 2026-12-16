@@ -41,8 +41,6 @@ Security vulnerabilities and exposed credentials must instead be reported privat
 
 Maintainers will review reports in good faith, preserve confidentiality to the extent lawful, avoid conflicts of interest, and take proportionate action. Measures may include a private caution, content moderation, a temporary restriction, or exclusion from project spaces. A person subject to a measure may seek review by emailing the same address with the subject "Code of Conduct Appeal". Retaliation against a reporter or participant in an investigation is prohibited.
 
-<p align="center"><a href="#top">Back to top</a></p>
-
 <hr>
 
 <a id="portugues"></a>
@@ -105,4 +103,6 @@ OneDirect 致力維持尊重、專業及協作的開源社群。參與者不應�
 
 維護者將本於善意審視報告，在合法範圍內保密、避免利益衝突並採取相稱措施。措施可包括私下告誡、內容管理、暫停參與或排除於專案空間之外。受措施影響的人士可電郵至同一地址，主旨註明「社群行為準則覆核」要求覆核。不得報復舉報人或參與調查的人士。
 
-<p align="center"><a href="#top">Back to top</a></p>
+Copyright 2026 OneDirect
+
+[⬆️ Back to top](#) · Made with 💚 by Macauers

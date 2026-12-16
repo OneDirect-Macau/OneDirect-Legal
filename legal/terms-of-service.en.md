@@ -386,4 +386,8 @@ This indemnity does not apply to the extent that a claim arises from OneDirect's
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️ Back to top](#) · Made with 💚 by Macauers
+
 </div>

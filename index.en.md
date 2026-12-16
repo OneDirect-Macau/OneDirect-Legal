@@ -85,4 +85,8 @@ Never post personal or sensitive data in an Issue. See the [Help Center](help/he
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️ Back to top](#) · Made with 💚 by Macauers
+
 </div>

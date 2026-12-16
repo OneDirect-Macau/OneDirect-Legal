@@ -95,7 +95,7 @@
 
 (a) **法律與幫助中心。** 除特定檔案另有指明外，本獨立儲存庫的法務網站原創材料依附件 A 及根目錄 `LICENSE` 所載 MIT License 授權。
 
-(b) **OneDirect-Open-Source。** 獨立公開 OneDirect-Open-Source 儲存庫就其發佈的原創軟件套件、模組、介面、測試、結構及文件，載有 Apache License 2.0 檔案，SPDX 標識為 `Apache-2.0`，聲明為「Copyright 2026 OneDirect contributors」。以其自身儲存庫的 `LICENSE`、NOTICE、檔案標頭及版本清單為準。
+(b) **OneDirect-Open-Source。** 獨立公開 OneDirect-Open-Source 儲存庫就其發佈的原創軟件套件、模組、介面、測試、結構及文件，載有 Apache License 2.0 檔案，SPDX 標識為 `Apache-2.0`，聲明為「Copyright 2026 OneDirect」。以其自身儲存庫的 `LICENSE`、NOTICE、檔案標頭及版本清單為準。
 
 (c) **OneDirect-Open-Data。** 獨立公開 OneDirect-Open-Data 儲存庫就其貢獻者有權許可的原創結構化目錄、JSON 檔案、選擇、規範化、索引、更正、計算幾何資料、中繼資料及文件，載有 Apache License 2.0 檔案。它不主張擁有或重新許可來自交通事務局、巴士營運商、澳門輕軌公司、MTR 或其他來源的上游官方交通資料；上游事實及紀錄仍受來源條款及權利規限。
 
@@ -117,7 +117,7 @@
 
 **3.1 授權內容。** 在第 2 節及具控制力許可的範圍內，OneDirect 免費授權任何取得法務網站原創材料副本的人士不受限制地處理該等材料，包括使用、複製、修改、合併、發佈、分發、再許可以及出售副本的權利，前提是遵守 MIT License 的條件。授權涵蓋本獨立法律與幫助中心出版項目中識別的原創範本、版面、樣式、腳本、導覽程式碼及原創文字。
 
-**3.2 歸屬條件。** MIT License 的主要條件，是在涵蓋材料的所有副本或重要部分中包含版權聲明及許可聲明，包括免責保證。分發者應在發佈內容中包含根目錄 `LICENSE` 或可讀的同等副本，保留「Copyright (c) 2026 OneDirect contributors」一行，並確保修改副本不會暗示 OneDirect 撰寫、批准或認可該修改。
+**3.2 歸屬條件。** MIT License 的主要條件，是在涵蓋材料的所有副本或重要部分中包含版權聲明及許可聲明，包括免責保證。分發者應在發佈內容中包含根目錄 `LICENSE` 或可讀的同等副本，保留「Copyright 2026 OneDirect」一行，並確保修改副本不會暗示 OneDirect 撰寫、批准或認可該修改。
 
 **3.3 允許的修改與商業使用。** 使用者可把法務網站改編為另一語言、更改樣式、增加章節、與另一靜態網站合併、於另一服務託管，或用於商業出版物，前提是符合 MIT 條件且不侵害第三方或商標權利。MIT License 不要求貢獻者披露專有修改，但要求保留適用聲明。如修改會造成來源或法律效力混淆，修改網站應說明重大變更。
 
@@ -145,11 +145,11 @@
 
 ### 4. 現有 OneDirect 軟件及開放數據儲存庫
 
-**4.1 獨立公開儲存庫的 Apache License 2.0。** 獨立公開 OneDirect-Open-Source 儲存庫及獨立公開 OneDirect-Open-Data 儲存庫，各就其有權依該許可發佈的材料，載有 Apache License 2.0 檔案，SPDX 標識為 `Apache-2.0`，版權聲明為「Copyright 2026 OneDirect contributors」。完整 Apache License 2.0 文本載於附件 B。本法律與幫助中心儲存庫不會重新許可該等儲存庫、撤銷其許可或改變其版權擁有權。上游官方交通資料仍屬其各自擁有人，不會僅因在 OneDirect-Open-Data 中規範化或編譯而成為 Apache-2.0。
+**4.1 獨立公開儲存庫的 Apache License 2.0。** 獨立公開 OneDirect-Open-Source 儲存庫及獨立公開 OneDirect-Open-Data 儲存庫，各就其有權依該許可發佈的材料，載有 Apache License 2.0 檔案，SPDX 標識為 `Apache-2.0`，版權聲明為「Copyright 2026 OneDirect」。完整 Apache License 2.0 文本載於附件 B。本法律與幫助中心儲存庫不會重新許可該等儲存庫、撤銷其許可或改變其版權擁有權。上游官方交通資料仍屬其各自擁有人，不會僅因在 OneDirect-Open-Data 中規範化或編譯而成為 Apache-2.0。
 
 **4.2 Apache-2.0 涵蓋的內容。** Apache License 2.0 就其條款授予廣泛版權許可及貢獻專利許可，允許複製、修改、分發及商業使用，但要求分發者提供許可副本、保留適用的版權／專利／商標／歸屬聲明、在修改檔案加上明顯變更聲明，並包含任何所需 NOTICE 內容。專利終止條款亦具重要性：如一方提起專利訴訟，指稱作品或貢獻侵害專利，該方對受影響作品的專利許可可能依許可規定終止。
 
-**4.3 Apache-2.0 不涵蓋的內容。** Apache-2.0 不授予商標許可，不把第三方資料或地圖圖磚變成 Apache 許可，亦不凌駕私隱、安全、道路安全或消費者法律。「Copyright 2026 OneDirect contributors」不表示 OneDirect 擁有交通事務局時間表、TCM 或 Transmac 公告、輕軌站名或 Mapbox 服務。再分發分叉必須保留許可與聲明、標示修改，並避免自稱 OneDirect 官方版本。
+**4.3 Apache-2.0 不涵蓋的內容。** Apache-2.0 不授予商標許可，不把第三方資料或地圖圖磚變成 Apache 許可，亦不凌駕私隱、安全、道路安全或消費者法律。「Copyright 2026 OneDirect」不表示 OneDirect 擁有交通事務局時間表、TCM 或 Transmac 公告、輕軌站名或 Mapbox 服務。再分發分叉必須保留許可與聲明、標示修改，並避免自稱 OneDirect 官方版本。
 
 **4.4 開放數據版本清單及完整性。** 開放數據版本應附有清單或 README，說明資料集、結構、版本、覆蓋範圍、座標參考系統、校驗碼、來源註記、已知限制及更正歷史。下游使用者應在依賴紀錄前核對校驗碼及閱讀版本 README。校驗碼確認檔案完整性，但其本身不能證明上游時間表最新，亦不能證明紀錄具法律權威。
 
@@ -381,7 +381,7 @@ The following is the complete canonical English text of the MIT License applicab
 ```text
 MIT License
 
-Copyright (c) 2026 OneDirect contributors
+Copyright 2026 OneDirect
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -410,7 +410,7 @@ The following text is reproduced from the Apache License 2.0 terms identified in
 
 ```text
 OneDirect Open Source
-Copyright 2026 OneDirect contributors
+Copyright 2026 OneDirect
 SPDX-License-Identifier: Apache-2.0
 
                                  Apache License
@@ -601,7 +601,7 @@ SPDX-License-Identifier: Apache-2.0
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright {yyyy} {name of copyright owner}
+   Copyright 2026 OneDirect
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -617,5 +617,9 @@ SPDX-License-Identifier: Apache-2.0
 ```
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
+
+Copyright 2026 OneDirect
+
+[⬆️返回最頂](#) · 由澳門人用💚製作
 
 </div>

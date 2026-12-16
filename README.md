@@ -54,10 +54,12 @@ Each entry page links only to content in its own language. All Markdown files ar
 ```text
 .
 ├── .github/
-│   └── ISSUE_TEMPLATE/
-│       ├── config.yml
-│       ├── data_correction.yml
-│       └── suggestion.yml
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── config.yml
+│   │   ├── data_correction.yml
+│   │   └── suggestion.yml
+│   └── workflows/
+│       └── update-copyright-year.yml
 ├── _layouts/
 │   └── default.html
 ├── assets/
@@ -200,3 +202,9 @@ For an optional minimal GitHub Pages build, the repository includes `jekyll-opti
 ## Licence
 
 The original Legal and Help Center templates, layouts, stylesheets, scripts, and original text in this repository are licensed under the MIT License in [LICENSE](LICENSE), unless a file indicates otherwise. The full MIT and Apache License 2.0 texts are also reproduced in the three `legal/licenses-and-data.*.md` files.
+
+The copyright year is updated automatically each 1 January by [`.github/workflows/update-copyright-year.yml`](.github/workflows/update-copyright-year.yml), which can also be run manually from GitHub Actions.
+
+Copyright 2026 OneDirect
+
+[⬆️ Back to top](#) · Made with 💚 by Macauers

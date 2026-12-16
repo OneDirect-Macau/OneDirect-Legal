@@ -95,7 +95,7 @@ Se um único ficheiro, pacote ou versão contiver avisos de licença, identifica
 
 (a) **Centro Jurídico e de Ajuda.** Salvo indicação específica num ficheiro, os Materiais Originais do Site Jurídico neste repositório independente são licenciados ao abrigo da Licença MIT reproduzida no Anexo A e no `LICENSE` da raiz.
 
-(b) **OneDirect-Open-Source.** O repositório público separado OneDirect-Open-Source contém ficheiros Apache License 2.0 com identificador SPDX `Apache-2.0` e o aviso «Copyright 2026 OneDirect contributors» para os pacotes de software, módulos, interfaces, testes, esquemas e documentação originais que publica. Controlam o seu próprio `LICENSE`, NOTICE, cabeçalhos de ficheiro e manifesto de versão.
+(b) **OneDirect-Open-Source.** O repositório público separado OneDirect-Open-Source contém ficheiros Apache License 2.0 com identificador SPDX `Apache-2.0` e o aviso «Copyright 2026 OneDirect» para os pacotes de software, módulos, interfaces, testes, esquemas e documentação originais que publica. Controlam o seu próprio `LICENSE`, NOTICE, cabeçalhos de ficheiro e manifesto de versão.
 
 (c) **OneDirect-Open-Data.** O repositório público separado OneDirect-Open-Data contém um ficheiro Apache License 2.0 para os catálogos estruturados, ficheiros JSON, seleção, normalização, indexação, correções, geometria calculada, metadados e documentação originais que os contribuidores tenham legitimidade para licenciar. Não reivindica propriedade nem relicencia Dados Oficiais de Transportes de Origem da DSAT, de um operador de autocarros, da sociedade do metro ligeiro, da MTR ou de outra fonte. Os factos e registos de origem permanecem sujeitos aos termos e direitos da fonte.
 
@@ -117,7 +117,7 @@ Se um único ficheiro, pacote ou versão contiver avisos de licença, identifica
 
 **3.1 A concessão.** Nos limites da Secção 2 e da licença aplicável, o OneDirect concede autorização gratuita a qualquer pessoa que obtenha uma cópia dos Materiais Originais do Site Jurídico para os utilizar sem restrições, incluindo os direitos de usar, copiar, modificar, fundir, publicar, distribuir, sublicenciar e vender cópias, sujeito às condições da Licença MIT. A autorização abrange modelos, layouts, estilos, scripts, código de navegação e textos originais identificados como parte desta publicação independente do Centro Jurídico e de Ajuda.
 
-**3.2 Condição de atribuição.** A condição central da Licença MIT é incluir o aviso de direitos de autor e de autorização — incluindo a exclusão de garantias — em todas as cópias ou partes substanciais dos materiais abrangidos. Um distribuidor deve incluir o ficheiro `LICENSE` da raiz ou uma cópia legível equivalente, manter a linha «Copyright (c) 2026 OneDirect contributors» e assegurar que uma cópia modificada não sugira que o OneDirect a escreveu, aprovou ou subscreveu.
+**3.2 Condição de atribuição.** A condição central da Licença MIT é incluir o aviso de direitos de autor e de autorização — incluindo a exclusão de garantias — em todas as cópias ou partes substanciais dos materiais abrangidos. Um distribuidor deve incluir o ficheiro `LICENSE` da raiz ou uma cópia legível equivalente, manter a linha «Copyright 2026 OneDirect» e assegurar que uma cópia modificada não sugira que o OneDirect a escreveu, aprovou ou subscreveu.
 
 **3.3 Modificações permitidas e uso comercial.** É possível adaptar o site jurídico para outro idioma, alterar estilos, acrescentar secções, combiná-lo com outro site estático, alojá-lo noutro serviço ou utilizá-lo numa publicação comercial, desde que as condições MIT sejam cumpridas e nenhum direito de terceiros ou marca seja violado. A Licença MIT não obriga o contribuidor a divulgar modificações proprietárias, mas exige a conservação do aviso aplicável. Um site modificado deve identificar alterações materiais quando isso evite confusão sobre a origem ou o efeito jurídico.
 
@@ -145,11 +145,11 @@ Se um único ficheiro, pacote ou versão contiver avisos de licença, identifica
 
 ### 4. Repositórios Existentes de Software e Dados Abertos do OneDirect
 
-**4.1 Apache License 2.0 nos repositórios públicos separados.** O repositório público separado OneDirect-Open-Source e o repositório público separado OneDirect-Open-Data contêm, cada um, um ficheiro Apache License 2.0 com identificador SPDX `Apache-2.0` e aviso «Copyright 2026 OneDirect contributors» para o material que o respetivo repositório tem legitimidade para publicar ao abrigo dessa licença. O texto integral da Apache License 2.0 é reproduzido no Anexo B. A existência deste Centro Jurídico e de Ajuda não relicencia esses repositórios, não revoga a sua licença nem altera a titularidade dos direitos de autor. Os Dados Oficiais de Transportes de Origem permanecem com os respetivos titulares e não passam a ser Apache-2.0 apenas por serem normalizados ou compilados no OneDirect-Open-Data.
+**4.1 Apache License 2.0 nos repositórios públicos separados.** O repositório público separado OneDirect-Open-Source e o repositório público separado OneDirect-Open-Data contêm, cada um, um ficheiro Apache License 2.0 com identificador SPDX `Apache-2.0` e aviso «Copyright 2026 OneDirect» para o material que o respetivo repositório tem legitimidade para publicar ao abrigo dessa licença. O texto integral da Apache License 2.0 é reproduzido no Anexo B. A existência deste Centro Jurídico e de Ajuda não relicencia esses repositórios, não revoga a sua licença nem altera a titularidade dos direitos de autor. Os Dados Oficiais de Transportes de Origem permanecem com os respetivos titulares e não passam a ser Apache-2.0 apenas por serem normalizados ou compilados no OneDirect-Open-Data.
 
 **4.2 Âmbito da Apache-2.0.** A Apache License 2.0 concede uma licença ampla de direitos de autor e uma licença de patentes para contribuições, sujeita aos seus termos. Permite reprodução, modificação, distribuição e uso comercial, mas exige que os distribuidores forneçam uma cópia da licença, conservem os avisos de direitos de autor, patentes, marcas e atribuição aplicáveis, assinalem ficheiros modificados e incluam qualquer conteúdo NOTICE exigido. A cláusula de cessação de patentes também é relevante: quem instaurar litígio de patentes alegando que a obra ou uma contribuição infringe uma patente pode perder a licença de patentes para a obra afetada, nos termos da licença.
 
-**4.3 O que a Apache-2.0 não cobre.** A Apache-2.0 não concede licença de marca, não transforma dados de terceiros ou mosaicos de mapas em material Apache e não afasta a privacidade, segurança, segurança rodoviária ou legislação de consumo. O aviso «Copyright 2026 OneDirect contributors» não significa que o OneDirect seja proprietário dos horários da DSAT, dos avisos da TCM ou da Transmac, dos nomes das estações do metro ligeiro ou dos serviços Mapbox. Uma bifurcação redistribuída deve conservar a licença e os avisos, assinalar modificações e evitar apresentar-se como versão oficial do OneDirect.
+**4.3 O que a Apache-2.0 não cobre.** A Apache-2.0 não concede licença de marca, não transforma dados de terceiros ou mosaicos de mapas em material Apache e não afasta a privacidade, segurança, segurança rodoviária ou legislação de consumo. O aviso «Copyright 2026 OneDirect» não significa que o OneDirect seja proprietário dos horários da DSAT, dos avisos da TCM ou da Transmac, dos nomes das estações do metro ligeiro ou dos serviços Mapbox. Uma bifurcação redistribuída deve conservar a licença e os avisos, assinalar modificações e evitar apresentar-se como versão oficial do OneDirect.
 
 **4.4 Manifestos e integridade das versões de dados abertos.** Uma versão de dados abertos deve incluir um manifesto ou README que descreva o conjunto de dados, o esquema, a versão, a cobertura, o sistema de referência de coordenadas, os checksums, as notas de origem, as limitações conhecidas e o histórico de correções. O consumidor deve verificar o checksum e ler o README antes de confiar num registo. O checksum confirma a integridade do ficheiro, mas não prova que um horário de origem está atualizado ou que o registo é uma fonte oficial.
 
@@ -381,7 +381,7 @@ The following is the complete canonical English text of the MIT License applicab
 ```text
 MIT License
 
-Copyright (c) 2026 OneDirect contributors
+Copyright 2026 OneDirect
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -410,7 +410,7 @@ The following text is reproduced from the Apache License 2.0 terms identified in
 
 ```text
 OneDirect Open Source
-Copyright 2026 OneDirect contributors
+Copyright 2026 OneDirect
 SPDX-License-Identifier: Apache-2.0
 
                                  Apache License
@@ -601,7 +601,7 @@ SPDX-License-Identifier: Apache-2.0
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright {yyyy} {name of copyright owner}
+   Copyright 2026 OneDirect
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -617,5 +617,9 @@ SPDX-License-Identifier: Apache-2.0
 ```
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
+
+Copyright 2026 OneDirect
+
+[⬆️ Voltar ao topo](#) · Feito com 💚 por macaenses
 
 </div>

@@ -386,4 +386,8 @@ OneDirect 是獨立專案，並非澳門特別行政區政府、交通事務局�
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️返回最頂](#) · 由澳門人用💚製作
+
 </div>

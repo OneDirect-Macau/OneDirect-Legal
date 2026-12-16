@@ -425,4 +425,8 @@ GitHub、電郵／轉寄供應商、Mapbox 或其他地圖供應商、交通來�
 
 <p class="back-to-top"><a href="#top">Back to top</a></p>
 
+Copyright 2026 OneDirect
+
+[⬆️返回最頂](#) · 由澳門人用💚製作
+
 </div>
