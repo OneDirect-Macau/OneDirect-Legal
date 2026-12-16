@@ -1,0 +1,147 @@
+name: "Transit Data Correction / 路線及站點資料糾錯 / Correção de Dados de Transportes"
+description: "Report a bus, LRT, station, timetable, or walking-route data issue. Never post personal data."
+title: "[Data Correction] "
+labels:
+  - data-correction
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Privacy warning — mandatory
+
+        This issue is public and searchable. Do **not** upload screenshots containing
+        your name, telephone number, Macau Resident Identity Card number, personal
+        email address, precise home address, live location, QR codes, passwords, or
+        access tokens. Crop or redact the status bar, account names, and precise
+        location where those details are not needed to explain the transit error.
+
+        Use the role-specific email instead of opening a public issue:
+        **privacy@onedirect.com** for privacy requests or accidental personal-data
+        disclosures; **legal@onedirect.com** for formal legal notices, copyright,
+        licensing, or transport-agency compliance; **security@onedirect.com** for
+        vulnerabilities or exposed credentials; and **support@onedirect.com** for
+        general support or other private matters unsuitable for a public issue.
+        Never post vulnerabilities, credentials, or personal data in an issue.
+
+        ---
+
+        ## 私隱警告（強制）
+
+        本 Issue 將公開顯示並可供搜尋。**請勿**上載含姓名、電話號碼、澳門居民身份證
+        編號、個人電郵、精確住宅地址、即時位置、二維碼、密碼或存取權杖的截圖。
+        如狀態列、帳戶名稱或精確位置與交通資料錯誤無關，請先裁剪或遮蓋。
+
+        如屬私人法律、私隱、安全或支援事項，請按用途改用以下電郵，不要建立公開 Issue：
+        **privacy@onedirect.com**（私隱要求或不慎披露個人資料）、
+        **legal@onedirect.com**（正式法律通知、版權、許可或交通機構合規聯絡）、
+        **security@onedirect.com**（漏洞或憑證外洩）及
+        **support@onedirect.com**（一般支援或其他不便公開的私人事項）。
+        切勿在 Issue 張貼漏洞、憑證或個人資料。
+
+        ---
+
+        ## Aviso de privacidade — obrigatório
+
+        Este issue é público e pesquisável. **Não carregue** capturas de ecrã que
+        contenham nome, número de telefone, número do Bilhete de Identidade de
+        Residente de Macau, correio eletrónico pessoal, morada residencial exata,
+        localização em tempo real, códigos QR, palavras-passe ou tokens de acesso.
+        Recorte ou oculte a barra de estado, nomes de conta e localização exata
+        quando esses elementos não forem necessários para explicar o erro.
+
+        Em vez de abrir um issue público, utilize o endereço específico:
+        **privacy@onedirect.com** para pedidos de privacidade ou divulgação acidental
+        de dados pessoais; **legal@onedirect.com** para avisos jurídicos formais,
+        direitos de autor, licenciamento ou conformidade com autoridades de
+        transportes; **security@onedirect.com** para vulnerabilidades ou credenciais
+        expostas; e **support@onedirect.com** para apoio geral ou outros assuntos
+        privados inadequados para um issue público. Nunca publique vulnerabilidades,
+        credenciais ou dados pessoais num issue.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "Transport mode / 交通方式 / Modo de transporte"
+      options:
+        - "Bus / 巴士 / Autocarro"
+        - "LRT / 輕軌 / Metro ligeiro"
+        - "Walking connection / 步行接駁 / Ligação pedonal"
+        - "Multimodal journey / 多模式行程 / Viagem multimodal"
+        - "Map display / 地圖顯示 / Visualização no mapa"
+        - "Other / 其他 / Outro"
+    validations:
+      required: true
+  - type: input
+    id: route
+    attributes:
+      label: "Bus route or LRT line / 巴士路線或輕軌路線 / Carreira de autocarro ou linha de metro ligeiro"
+      description: "Enter the route number or line name exactly as shown in OneDirect. / 請按 OneDirect 顯示的名稱填寫。 / Indique a carreira ou linha conforme apresentada no OneDirect."
+      placeholder: "Example / 例如 / Exemplo: 3, 25B, or Linha da Taipa"
+    validations:
+      required: true
+  - type: input
+    id: direction
+    attributes:
+      label: "Direction or destination / 行駛方向或目的地 / Sentido ou destino"
+      description: "State the direction, terminus, or destination shown on the route. / 請填寫路線顯示的方向、總站或目的地。 / Indique o sentido, terminal ou destino apresentado."
+      placeholder: "Example / 例如 / Exemplo: Toward Border Gate / 往關閘 / Em direção à Portas do Cerco"
+    validations:
+      required: true
+  - type: input
+    id: stop
+    attributes:
+      label: "Stop or station name and code / 站點或車站名稱及代碼 / Nome e código da paragem ou estação"
+      description: "Include the stop code if one is displayed. Do not include your current location. / 如畫面有站點代碼請一併填寫；切勿填寫你的即時位置。 / Inclua o código da paragem, se apresentado; não inclua a sua localização atual."
+      placeholder: "Example / 例如 / Exemplo: M123 — 關閘廣場 / Praça das Portas do Cerco"
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy
+    attributes:
+      label: "What is wrong, and what is correct? / 錯誤內容與正確資料 / O que está incorreto e o que é correto?"
+      description: "Compare what OneDirect showed with the official notice, on-site sign, timetable, or other reliable source. / 請對照 OneDirect 顯示內容與現場站牌、官方公告或可靠資料來源。 / Compare o que o OneDirect apresentou com avisos oficiais, placas no local, horários ou outra fonte fiável."
+      placeholder: "Observed / 實際看到 / Observado: Describe what OneDirect displayed.\nExpected or official source / 應為或官方來源 / Esperado ou fonte oficial: Describe the correct information and its source."
+    validations:
+      required: true
+  - type: input
+    id: observed_at
+    attributes:
+      label: "When did you observe it? / 發生時間 / Data e hora da observação"
+      description: "Use local Macau time if known. Approximate times are acceptable. Do not add personal schedule details. / 如知道請以澳門本地時間填寫；可填大約時間，請勿加入個人行程資料。 / Indique a hora local de Macau, se souber; horas aproximadas são aceitáveis. Não inclua dados pessoais de agenda."
+      placeholder: "Example / 例如 / Exemplo: 15 Dec 2026, 08:15 (Macau)"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Device and operating-system version / 裝置型號與系統版本 / Dispositivo e versão do sistema operativo"
+      description: "A model name and OS version are enough. Do not include a device serial number or account identifier. / 只需型號與系統版本，切勿填寫序號或帳戶標識。 / Basta o modelo e a versão; não inclua número de série nem identificador de conta."
+      placeholder: "Example / 例如 / Exemplo: Pixel 9, Android 16 / iPhone 16, iOS 20"
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: "OneDirect version / OneDirect 版本 / Versão do OneDirect"
+      description: "Optional. Find it in the app's About or release information. / 選填。 / Opcional."
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence or official reference / 證據或官方參考 / Prova ou referência oficial"
+      description: "Optional. Paste a public official link or describe a screenshot after removing all personal data. Never upload an unredacted screenshot. / 選填。可提供公開官方連結，或在移除所有個人資料後描述截圖內容；切勿上載未遮蓋的截圖。 / Opcional. Indique uma ligação pública oficial ou descreva uma captura após remover todos os dados pessoais. Nunca carregue capturas não ocultadas."
+      placeholder: "Official announcement URL or redacted evidence description / 官方公告網址或已遮蓋證據說明 / URL de anúncio oficial ou descrição de prova ocultada"
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: "Confirmations / 確認事項 / Confirmações"
+      options:
+        - label: "I confirm that this public issue contains no personal data, precise private location, credentials, or unredacted screenshots. / 本人確認本公開 Issue 不包含個人資料、精確私人位置、憑證或未遮蓋截圖。 / Confirmo que este issue público não contém dados pessoais, localização privada exata, credenciais ou capturas não ocultadas."
+          required: true
+        - label: "I understand that OneDirect is not DSAT or a transport operator and that official on-site notices and operator announcements prevail. / 本人明白 OneDirect 並非交通事務局或交通營運商，現場公告及營運商公布為準。 / Compreendo que o OneDirect não é a DSAT nem um operador de transportes e que os avisos no local e os anúncios dos operadores prevalecem."
+          required: true
+        - label: "I understand that this report will be publicly visible and is submitted under the GitHub Terms of Service. / 本人明白本報告將公開顯示，並依 GitHub 服務條款提交。 / Compreendo que este relatório ficará visível ao público e é submetido ao abrigo dos Termos de Serviço do GitHub."
+          required: true

@@ -1,0 +1,41 @@
+title: "OneDirect Legal & Help Center"
+short_title: "OneDirect"
+description: >-
+  Official legal documents, open-source and public-data notices, and user
+  support resources for OneDirect, an independent multimodal transit
+  navigation project for Macau.
+lang: en
+timezone: Asia/Macau
+markdown: kramdown
+permalink: pretty
+github_org_url: "https://github.com/OneDirect-Macau"
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: false
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+  toc_levels: 2..3
+
+sass:
+  style: compressed
+  sourcemap: never
+
+exclude:
+  - README.md
+  - node_modules
+  - vendor
+  - .git
+  - Gemfile
+  - Gemfile.lock

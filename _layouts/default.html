@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="{{ page.html_lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta name="robots" content="index, follow">
+    <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+    <link rel="icon" type="image/svg+xml" href="{{ page.root }}assets/images/onedirect-mark.svg">
+    <link rel="stylesheet" href="{{ page.root }}assets/css/style.css">
+  </head>
+  <body class="{% if page.section %}section-{{ page.section }}{% else %}section-home{% endif %}">
+    {% if page.html_lang == "pt" %}
+      {% assign skip_label = "Ir para o conteúdo principal" %}
+      {% assign brand_product = "Centro Jurídico e de Ajuda" %}
+      {% assign nav_home = "Início" %}
+      {% assign nav_terms = "Termos" %}
+      {% assign nav_privacy = "Privacidade" %}
+      {% assign nav_licenses = "Licenças e Dados" %}
+      {% assign nav_help = "Centro de Ajuda" %}
+      {% assign nav_feedback = "Enviar comentários" %}
+      {% assign footer_summary = "Navegação multimodal independente para Macau. Estas páginas não constituem uma publicação oficial do Governo da RAEM, da DSAT ou de qualquer operador de transportes." %}
+      {% assign footer_legal = "Informação jurídica e privacidade" %}
+      {% assign footer_resources = "Recursos" %}
+      {% assign footer_terms = "Termos de Serviço" %}
+      {% assign footer_privacy = "Política de Privacidade" %}
+      {% assign footer_licenses = "Licenças e Dados" %}
+      {% assign footer_help = "Centro de Ajuda" %}
+      {% assign footer_github = "Organização GitHub" %}
+      {% assign footer_rights = "Direitos de autor © 2026 contribuidores do OneDirect. Todos os direitos reservados, salvo quando expressamente licenciados." %}
+      {% assign footer_version = "Versão 1.0 · Última atualização em 15 de dezembro de 2026" %}
+    {% elsif page.html_lang == "zh-Hant-MO" %}
+      {% assign skip_label = "跳至主要內容" %}
+      {% assign brand_product = "法律與幫助中心" %}
+      {% assign nav_home = "首頁" %}
+      {% assign nav_terms = "服務條款" %}
+      {% assign nav_privacy = "私隱政策" %}
+      {% assign nav_licenses = "許可與數據" %}
+      {% assign nav_help = "幫助中心" %}
+      {% assign nav_feedback = "提交意見" %}
+      {% assign footer_summary = "澳門獨立多模式交通導航工具。本頁並非澳門特別行政區政府、交通事務局或任何交通營運商的官方出版物。" %}
+      {% assign footer_legal = "法律與私隱" %}
+      {% assign footer_resources = "資源" %}
+      {% assign footer_terms = "服務條款" %}
+      {% assign footer_privacy = "私隱政策" %}
+      {% assign footer_licenses = "許可與數據聲明" %}
+      {% assign footer_help = "幫助中心" %}
+      {% assign footer_github = "GitHub 組織" %}
+      {% assign footer_rights = "Copyright © 2026 OneDirect 貢獻者。除明確許可外，保留一切權利。" %}
+      {% assign footer_version = "版本 1.0 · 最後更新於 2026 年 12 月 15 日" %}
+    {% else %}
+      {% assign skip_label = "Skip to main content" %}
+      {% assign brand_product = "Legal & Help Center" %}
+      {% assign nav_home = "Home" %}
+      {% assign nav_terms = "Terms" %}
+      {% assign nav_privacy = "Privacy" %}
+      {% assign nav_licenses = "Licenses & Data" %}
+      {% assign nav_help = "Help Center" %}
+      {% assign nav_feedback = "Submit feedback" %}
+      {% assign footer_summary = "Independent multimodal transit navigation for Macau. These pages are not an official publication of the Macau SAR Government, DSAT, or any transport operator." %}
+      {% assign footer_legal = "Legal & privacy" %}
+      {% assign footer_resources = "Resources" %}
+      {% assign footer_terms = "Terms of Service" %}
+      {% assign footer_privacy = "Privacy Policy" %}
+      {% assign footer_licenses = "Licenses & Data" %}
+      {% assign footer_help = "Help Center" %}
+      {% assign footer_github = "GitHub organization" %}
+      {% assign footer_rights = "Copyright © 2026 OneDirect contributors. All rights reserved except where expressly licensed." %}
+      {% assign footer_version = "Version 1.0 · Last updated 15 December 2026" %}
+    {% endif %}
+
+    <a class="skip-link" href="#main-content">{{ skip_label }}</a>
+
+    <header class="site-header">
+      <div class="utility-bar">
+        <div class="utility-inner shell">
+          <a class="brand" href="{{ page.lang_root }}" aria-label="OneDirect {{ brand_product | escape }}">
+            <img class="brand-mark" src="{{ page.root }}assets/images/onedirect-mark.svg" alt="" width="28" height="28">
+            <span class="brand-name">OneDirect</span>
+            <span class="brand-divider" aria-hidden="true">/</span>
+            <span class="brand-product">{{ brand_product }}</span>
+          </a>
+
+          <nav class="language-switch" aria-label="Document languages">
+            <a href="{{ page.alternates.en }}" lang="en" hreflang="en"{% if page.html_lang == "en" %} aria-current="true"{% endif %}>English</a>
+            <a href="{{ page.alternates.pt }}" lang="pt" hreflang="pt"{% if page.html_lang == "pt" %} aria-current="true"{% endif %}>Português</a>
+            <a href="{{ page.alternates.zh }}" lang="zh-Hant-MO" hreflang="zh-Hant-MO"{% if page.html_lang == "zh-Hant-MO" %} aria-current="true"{% endif %}>繁體中文</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="primary-bar">
+        <nav class="primary-nav shell" aria-label="Primary navigation">
+          <a href="{{ page.lang_root }}"{% if page.nav == "home" %} aria-current="page"{% endif %}>{{ nav_home }}</a>
+          <a href="{{ page.lang_root }}legal/terms-of-service/"{% if page.nav == "terms" %} aria-current="page"{% endif %}>{{ nav_terms }}</a>
+          <a href="{{ page.lang_root }}legal/privacy-policy/"{% if page.nav == "privacy" %} aria-current="page"{% endif %}>{{ nav_privacy }}</a>
+          <a href="{{ page.lang_root }}legal/licenses-and-data/"{% if page.nav == "licenses" %} aria-current="page"{% endif %}>{{ nav_licenses }}</a>
+          <a href="{{ page.lang_root }}help/"{% if page.nav == "help" %} aria-current="page"{% endif %}>{{ nav_help }}</a>
+          {% if site.github.repository_url %}
+            <a class="nav-external" href="{{ site.github.repository_url }}/issues/new/choose">{{ nav_feedback }}</a>
+          {% else %}
+            <a class="nav-external" href="{{ site.github_org_url | default: 'https://github.com/OneDirect-Macau' }}">GitHub</a>
+          {% endif %}
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div>
+          <a class="footer-brand" href="{{ page.lang_root }}">
+            <img src="{{ page.root }}assets/images/onedirect-mark.svg" alt="" width="24" height="24">
+            <span>OneDirect</span>
+          </a>
+          <p class="footer-summary">{{ footer_summary }}</p>
+        </div>
+        <div>
+          <p class="footer-heading">{{ footer_legal }}</p>
+          <a href="mailto:privacy@onedirect.com">privacy@onedirect.com</a>
+          <a href="mailto:legal@onedirect.com">legal@onedirect.com</a>
+          <a href="mailto:security@onedirect.com">security@onedirect.com</a>
+          <a href="{{ page.lang_root }}legal/privacy-policy/">{{ footer_privacy }}</a>
+          <a href="{{ page.lang_root }}legal/terms-of-service/">{{ footer_terms }}</a>
+        </div>
+        <div>
+          <p class="footer-heading">{{ footer_resources }}</p>
+          <a href="mailto:support@onedirect.com">support@onedirect.com</a>
+          <a href="mailto:github@onedirect.com">github@onedirect.com</a>
+          <a href="{{ page.lang_root }}legal/licenses-and-data/">{{ footer_licenses }}</a>
+          <a href="{{ page.lang_root }}help/">{{ footer_help }}</a>
+          <a href="{{ site.github_org_url | default: 'https://github.com/OneDirect-Macau' }}">{{ footer_github }}</a>
+        </div>
+      </div>
+      <div class="shell footer-bottom">
+        <p>{{ footer_rights }}</p>
+        <p>{{ footer_version }}</p>
+      </div>
+    </footer>
+  </body>
+</html>

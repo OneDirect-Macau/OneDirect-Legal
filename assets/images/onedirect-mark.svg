@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">OneDirect</title>
+  <desc id="desc">A geometric route mark with three connected stops</desc>
+  <rect width="64" height="64" rx="14" fill="#0b0d10"/>
+  <path d="M18 43V25c0-4 3-7 7-7h14c4 0 7 3 7 7v11c0 4-3 7-7 7H25" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="25" cy="43" r="4" fill="#6ea8ff"/>
+  <circle cx="39" cy="32" r="3" fill="#ffffff"/>
+  <path d="M39 32 48 23" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="23" r="3" fill="#ffffff"/>
+</svg>

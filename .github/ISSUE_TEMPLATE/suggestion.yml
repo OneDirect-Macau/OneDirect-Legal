@@ -1,0 +1,113 @@
+name: "Feature Suggestion / 功能建議 / Sugestão de Funcionalidade"
+description: "Suggest an improvement to OneDirect. Do not include personal or sensitive data."
+title: "[Suggestion] "
+labels:
+  - suggestion
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Privacy warning
+
+        GitHub Issues are public. Do **not** include your name, telephone number,
+        Macau Resident Identity Card number, personal email address, precise home
+        address, passwords, access tokens, or any other personally identifiable
+        information. Redact names, account identifiers, and exact locations from
+        screenshots before uploading them.
+
+        Use the role-specific email instead of opening a public issue:
+        **privacy@onedirect.com** for privacy requests or accidental personal-data
+        disclosures; **legal@onedirect.com** for formal legal notices, copyright,
+        licensing, or transport-agency compliance; **security@onedirect.com** for
+        vulnerabilities or exposed credentials; and **support@onedirect.com** for
+        general support or other private matters unsuitable for a public issue.
+        Never post vulnerabilities, credentials, or personal data in an issue.
+
+        ---
+
+        ## 私隱警告
+
+        GitHub Issue 屬公開內容。**請勿**填寫姓名、電話號碼、澳門居民身份證編號、
+        個人電郵、精確住宅地址、密碼、存取權杖或其他可識別個人身份的資料。上載截圖前，
+        請遮蓋姓名、帳戶標識及精確位置。
+
+        如屬私人法律、私隱、安全或支援事項，請按用途改用以下電郵，不要建立公開 Issue：
+        **privacy@onedirect.com**（私隱要求或不慎披露個人資料）、
+        **legal@onedirect.com**（正式法律通知、版權、許可或交通機構合規聯絡）、
+        **security@onedirect.com**（漏洞或憑證外洩）及
+        **support@onedirect.com**（一般支援或其他不便公開的私人事項）。
+        切勿在 Issue 張貼漏洞、憑證或個人資料。
+
+        ---
+
+        ## Aviso de privacidade
+
+        Os Issues do GitHub são públicos. **Não inclua** nome, número de telefone,
+        número do Bilhete de Identidade de Residente de Macau, correio eletrónico
+        pessoal, morada residencial exata, palavras-passe, tokens de acesso ou
+        quaisquer outros dados pessoais identificáveis. Antes de carregar capturas
+        de ecrã, oculte nomes, identificadores de conta e localizações exatas.
+
+        Em vez de abrir um issue público, utilize o endereço específico:
+        **privacy@onedirect.com** para pedidos de privacidade ou divulgação acidental
+        de dados pessoais; **legal@onedirect.com** para avisos jurídicos formais,
+        direitos de autor, licenciamento ou conformidade com autoridades de
+        transportes; **security@onedirect.com** para vulnerabilidades ou credenciais
+        expostas; e **support@onedirect.com** para apoio geral ou outros assuntos
+        privados inadequados para um issue público. Nunca publique vulnerabilidades,
+        credenciais ou dados pessoais num issue.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "Suggestion / 功能建議 / Sugestão"
+      description: "Describe the feature or improvement you would like to see. / 請描述你希望新增或改善的功能。 / Descreva a funcionalidade ou melhoria que gostaria de ver."
+      placeholder: "What should OneDirect do, and for whom? / OneDirect 應如何運作，適合哪些使用者？ / O que deve o OneDirect fazer e para quem?"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or user need / 問題或使用需要 / Problema ou necessidade"
+      description: "Explain the task, difficulty, or limitation that motivates this suggestion. / 請說明目前遇到的困難、使用情境或限制。 / Explique a tarefa, dificuldade ou limitação que motiva a sugestão."
+      placeholder: "Example: When changing from bus to LRT, I would like clearer transfer walking guidance. / 例如：由巴士轉乘輕軌時，希望有更清晰的步行接駁指引。 / Exemplo: ao mudar de autocarro para metro ligeiro, gostaria de orientação mais clara para a transferência a pé."
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform / 平台 / Plataforma"
+      options:
+        - "Android"
+        - "iOS"
+        - "Progressive Web App (PWA)"
+        - "All platforms / 所有平台 / Todas as plataformas"
+        - "Not applicable / 不適用 / Não aplicável"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "App or page version / 應用程式或頁面版本 / Versão da aplicação ou página"
+      description: "Optional. You can find this in the app's About or release information. / 選填。 / Opcional."
+      placeholder: "Example: 1.0.0 or 15 December 2026"
+    validations:
+      required: false
+  - type: textarea
+    id: proposed_experience
+    attributes:
+      label: "Suggested experience / 建議體驗 / Experiência sugerida"
+      description: "Optional. Describe how the improvement should appear or behave. / 選填。 / Opcional."
+      placeholder: "Describe the expected outcome without including any personal data. / 請在不上載個人資料的前提下描述預期效果。 / Descreva o resultado esperado sem dados pessoais."
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: "Confirmations / 確認事項 / Confirmações"
+      options:
+        - label: "I confirm that this public issue contains no personal or sensitive data. / 本人確認本公開 Issue 不包含任何個人或敏感資料。 / Confirmo que este Issue público não contém dados pessoais ou sensíveis."
+          required: true
+        - label: "I understand that OneDirect is an independent project and is not an official government or transport-operator service. / 本人明白 OneDirect 是獨立專案，並非政府或交通營運商的官方服務。 / Compreendo que o OneDirect é um projeto independente e não é um serviço oficial do Governo ou de um operador de transportes."
+          required: true
+        - label: "I agree to submit this report under the GitHub Terms of Service and acknowledge that it will be publicly visible. / 本人同意依 GitHub 服務條款提交本報告，並明白其內容將公開顯示。 / Concordo em submeter este relatório ao abrigo dos Termos de Serviço do GitHub e reconheço que ficará visível ao público."
+          required: true
