@@ -2,19 +2,23 @@
 
 <a id="top"></a>
 
-<div align="center" markdown="1">
+<p align="right">
+  <a href="./licenses-and-data.en.md">English (UK)</a> ·
+  <a href="./licenses-and-data.pt.md">Português</a> ·
+  <a href="./licenses-and-data.zh.md"><strong>繁體中文</strong></a> ·
+  <a href="../README.md">返回總覽首頁</a>
+</p>
 
-# 開源許可與公共數據來源聲明
+<p align="center">
+  <img src="../assets/readme/licenses-banner.zh.png" alt="OneDirect 許可與數據橫幅" width="100%" />
+</p>
 
-<hr>
-
-開源許可、第三方聲明與公共數據來源歸屬。
-
-![Version 1.0](https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square) ![Effective: 2026-12-15](https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square) ![Jurisdiction: Macau SAR](https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square) ![Governing: EN & PT](https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square)
-
-[English](./licenses-and-data.en.md) · [Português](./licenses-and-data.pt.md) · [繁體中文](./licenses-and-data.zh.md) · [返回總覽首頁](../README.md)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square" alt="Version 1.0" />
+  <img src="https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square" alt="Effective: 2026-12-15" />
+  <img src="https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square" alt="Jurisdiction: Macau SAR" />
+  <img src="https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square" alt="Governing: EN &amp; PT" />
+</p>
 
 <div class="legal-content markdown-document" markdown="1">
 

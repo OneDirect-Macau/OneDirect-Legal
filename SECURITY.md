@@ -2,17 +2,16 @@
 
 <a id="top"></a>
 
-<div align="center" markdown="1">
+<p align="right">
+  <a href="#english"><strong>English (UK)</strong></a> ·
+  <a href="#portugues">Português</a> ·
+  <a href="#zh">繁體中文</a> ·
+  <a href="README.md">Repository Home</a>
+</p>
 
-# Security Policy
-
-<hr>
-
-Private vulnerability disclosure and security safeguards for OneDirect.
-
-[English](#english) · [Português](#portugues) · [繁體中文](#zh)
-
-</div>
+<p align="center">
+  <img src="assets/readme/security-banner.en.png" alt="OneDirect Security banner" width="100%" />
+</p>
 
 <a id="english"></a>
 

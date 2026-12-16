@@ -2,19 +2,22 @@
 
 <a id="top"></a>
 
-<div align="center" markdown="1">
+<p align="right">
+  <a href="./index.en.md"><strong>English (UK)</strong></a> ·
+  <a href="./index.pt.md">Português</a> ·
+  <a href="./index.zh.md">繁體中文</a>
+</p>
 
-# OneDirect Legal & Help Center
+<p align="center">
+  <img src="./assets/readme/legal-banner.en.png" alt="OneDirect Legal banner" width="100%" />
+</p>
 
-<hr>
-
-Official legal documents and user support for OneDirect in Macau.
-
-![Version 1.0](https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square) ![Effective: 2026-12-15](https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square) ![Jurisdiction: Macau SAR](https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square) ![Governing: EN & PT](https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square)
-
-[English](./index.en.md) · [Português](./index.pt.md) · [繁體中文](./index.zh.md) · [Repository Home](./README.md)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square" alt="Version 1.0" />
+  <img src="https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square" alt="Effective: 2026-12-15" />
+  <img src="https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square" alt="Jurisdiction: Macau SAR" />
+  <img src="https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square" alt="Governing: EN &amp; PT" />
+</p>
 
 Official legal documents, open-source and public-data notices, and user support resources for **OneDirect**, an independent multimodal navigation project covering Macau public buses, the Macao Light Rapid Transit, and walking connections.
 
@@ -60,8 +63,30 @@ Each entry page links only to content in its own language. All Markdown files ar
 ├── assets/
 │   ├── css/
 │   │   └── style.scss
-│   └── images/
-│       └── onedirect-mark.svg
+│   ├── images/
+│   │   └── onedirect-mark.svg
+│   └── readme/
+│       ├── conduct-banner.en.png
+│       ├── conduct-banner.pt.png
+│       ├── conduct-banner.zh.png
+│       ├── help-banner.en.png
+│       ├── help-banner.pt.png
+│       ├── help-banner.zh.png
+│       ├── legal-banner.en.png
+│       ├── legal-banner.pt.png
+│       ├── legal-banner.zh.png
+│       ├── licenses-banner.en.png
+│       ├── licenses-banner.pt.png
+│       ├── licenses-banner.zh.png
+│       ├── privacy-banner.en.png
+│       ├── privacy-banner.pt.png
+│       ├── privacy-banner.zh.png
+│       ├── security-banner.en.png
+│       ├── security-banner.pt.png
+│       ├── security-banner.zh.png
+│       ├── user-policy-banner.en.png
+│       ├── user-policy-banner.pt.png
+│       └── user-policy-banner.zh.png
 ├── help/
 │   ├── help-center.en.md
 │   ├── help-center.pt.md
@@ -91,7 +116,7 @@ Each entry page links only to content in its own language. All Markdown files ar
 
 All publications below have the same version and dates: **Version 1.0 · Effective 15 December 2026 · Last updated 15 December 2026**.
 
-### Terms of Service
+### User Policy
 
 - [English — legal/terms-of-service.en.md](legal/terms-of-service.en.md)
 - [Português — legal/terms-of-service.pt.md](legal/terms-of-service.pt.md)
@@ -115,7 +140,7 @@ All publications below have the same version and dates: **Version 1.0 · Effecti
 - [Português — help/help-center.pt.md](help/help-center.pt.md)
 - [繁體中文 — help/help-center.zh.md](help/help-center.zh.md)
 
-Every main chapter in the Terms of Service, Privacy Policy, Open Source Licenses and Public Data notice, and Help Center ends with a `Back to top` link returning to the top of that single-language document.
+Every main chapter in the User Policy, Privacy Policy, Open Source Licenses and Public Data notice, and Help Center ends with a `Back to top` link returning to the top of that single-language document.
 
 ## Independence, governing law, and jurisdiction
 
@@ -163,7 +188,7 @@ Complete step-by-step instructions are available in:
 
 ## Markdown and GitHub Pages rendering
 
-GitHub Markdown is the primary presentation. Every content file starts with the same centered Banner, status badges, direct Markdown language links, and Repository Home link. No YAML block is required or displayed.
+GitHub Markdown is the primary presentation. Every Markdown file starts with the shared OneDirect image Banner in its applicable language, followed by direct language links, a Repository Home link where applicable, and the document's status badges where used. No YAML block is required or displayed.
 
 For an optional minimal GitHub Pages build, the repository includes `jekyll-optional-front-matter` and `jekyll-relative-links` configuration, a single stylesheet hook, and a small static `index.html` router. No custom domain or `CNAME` file is required.
 

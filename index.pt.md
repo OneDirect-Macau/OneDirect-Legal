@@ -2,19 +2,23 @@
 
 <a id="top"></a>
 
-<div align="center" markdown="1">
+<p align="right">
+  <a href="./index.en.md">English (UK)</a> ·
+  <a href="./index.pt.md"><strong>Português</strong></a> ·
+  <a href="./index.zh.md">繁體中文</a> ·
+  <a href="README.md">Início do Repositório</a>
+</p>
 
-# Centro Jurídico e de Ajuda do OneDirect
+<p align="center">
+  <img src="./assets/readme/legal-banner.pt.png" alt="OneDirect Jurídico banner" width="100%" />
+</p>
 
-<hr>
-
-Documentos jurídicos oficiais e apoio ao utilizador do OneDirect em Macau.
-
-![Version 1.0](https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square) ![Effective: 2026-12-15](https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square) ![Jurisdiction: Macau SAR](https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square) ![Governing: EN & PT](https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square)
-
-[English](./index.en.md) · [Português](./index.pt.md) · [繁體中文](./index.zh.md) · [Início do Repositório](README.md)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square" alt="Version 1.0" />
+  <img src="https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square" alt="Effective: 2026-12-15" />
+  <img src="https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square" alt="Jurisdiction: Macau SAR" />
+  <img src="https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square" alt="Governing: EN &amp; PT" />
+</p>
 
 <div class="legal-content markdown-document" markdown="1">
 
@@ -27,7 +31,7 @@ As quatro publicações jurídicas e de apoio têm a mesma Data de Entrada em Vi
 <div class="card-grid" markdown="0">
   <article class="card">
     <p class="card-kicker">Contrato</p>
-    <h3><a href="legal/terms-of-service.pt.md">Termos de Serviço</a></h3>
+    <h3><a href="legal/terms-of-service.pt.md">Política do Utilizador</a></h3>
     <p>Definições, âmbito multimodal, utilização aceitável, segurança rodoviária, código aberto, estados padronizados de ETA, responsabilidade com reservas de lei imperativa, indemnização, alterações, lei de Macau e jurisdição exclusiva.</p>
     <div class="card-meta"><span>Versão 1.0</span><span>Vigência 15 dez 2026</span></div>
   </article>

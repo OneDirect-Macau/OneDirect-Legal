@@ -1,3 +1,5 @@
+![OneDirect User Policy banner](../assets/readme/user-policy-banner.en.png)
+
 # OneDirect Policies — Consolidated Plain-Text Review Copy
 
 Export date: 2026-12-16
@@ -13,7 +15,7 @@ This export consolidates the complete English, Portuguese, and Traditional Chine
 - Open Source Licenses and Public Data Attribution: 15 chapters plus Appendices A and B in each language.
 - Help Center and Operational Guidance: 8 chapters in each language, including safety, privacy, ETA, weather, and GitHub Issue rules.
 
-Visual and web-only material has been removed, including HTML wrappers, Banner markup, stylesheet links, Shields.io badges, navigation links, table-of-contents link boxes, in-page anchors, return-to-top controls, and decorative separators. The substantive legal and policy text, clause numbering, official licence texts, cross-references, and language notices have not been shortened.
+Visual and web-only material from the source documents has been removed, including HTML wrappers, source Banner markup, stylesheet links, Shields.io badges, navigation links, table-of-contents link boxes, in-page anchors, return-to-top controls, and decorative separators. A single shared review-cover banner image is retained at the top of this consolidated file. The substantive legal and policy text, clause numbering, official licence texts, cross-references, and language notices have not been shortened.
 
 Each document block identifies its source file, language, and language status. All clause headings and subclause numbers retain their original numbering. The English and Portuguese versions are authoritative over the Traditional Chinese version. If the English and Portuguese versions differ, the Portuguese version prevails in Macau, except where mandatory law or the controlling open-source licence provides otherwise. The official MIT License and Apache License 2.0 texts in Appendices A and B remain in English.
 

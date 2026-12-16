@@ -2,19 +2,23 @@
 
 <a id="top"></a>
 
-<div align="center" markdown="1">
+<p align="right">
+  <a href="./help-center.en.md">English (UK)</a> ·
+  <a href="./help-center.pt.md"><strong>Português</strong></a> ·
+  <a href="./help-center.zh.md">繁體中文</a> ·
+  <a href="../README.md">Início do Repositório</a>
+</p>
 
-# Centro de Ajuda
+<p align="center">
+  <img src="../assets/readme/help-banner.pt.png" alt="OneDirect Centro de Ajuda banner" width="100%" />
+</p>
 
-<hr>
-
-Guias de utilização segura, apoio offline e comentários no GitHub.
-
-![Version 1.0](https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square) ![Effective: 2026-12-15](https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square) ![Jurisdiction: Macau SAR](https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square) ![Governing: EN & PT](https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square)
-
-[English](./help-center.en.md) · [Português](./help-center.pt.md) · [繁體中文](./help-center.zh.md) · [Início do Repositório](../README.md)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square" alt="Version 1.0" />
+  <img src="https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square" alt="Effective: 2026-12-15" />
+  <img src="https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square" alt="Jurisdiction: Macau SAR" />
+  <img src="https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square" alt="Governing: EN &amp; PT" />
+</p>
 
 <div class="legal-content markdown-document" markdown="1">
 
@@ -378,7 +382,7 @@ O apoio geral ao utilizador, incluindo ajuda com navegação, catálogos offline
 
 **8.4 Documentos jurídicos**
 
-Leia os [Termos de Serviço](../legal/terms-of-service.pt.md), a [Política de Privacidade](../legal/privacy-policy.pt.md) e as [Licenças de Código Aberto e Atribuição de Dados Públicos](../legal/licenses-and-data.pt.md) antes de confiar no Serviço.
+Leia a [Política do Utilizador](../legal/terms-of-service.pt.md), a [Política de Privacidade](../legal/privacy-policy.pt.md) e as [Licenças de Código Aberto e Atribuição de Dados Públicos](../legal/licenses-and-data.pt.md) antes de confiar no Serviço.
 
 **8.5 Língua prevalecente e jurisdição**
 

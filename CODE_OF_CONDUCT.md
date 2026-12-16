@@ -2,17 +2,16 @@
 
 <a id="top"></a>
 
-<div align="center" markdown="1">
+<p align="right">
+  <a href="#english"><strong>English (UK)</strong></a> ·
+  <a href="#portugues">Português</a> ·
+  <a href="#zh">繁體中文</a> ·
+  <a href="README.md">Repository Home</a>
+</p>
 
-# Code of Conduct
-
-<hr>
-
-Community standards for respectful and lawful participation in OneDirect.
-
-[English](#english) · [Português](#portugues) · [繁體中文](#zh)
-
-</div>
+<p align="center">
+  <img src="assets/readme/conduct-banner.en.png" alt="OneDirect Code of Conduct banner" width="100%" />
+</p>
 
 <a id="english"></a>
 

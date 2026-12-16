@@ -2,19 +2,23 @@
 
 <a id="top"></a>
 
-<div align="center" markdown="1">
+<p align="right">
+  <a href="./help-center.en.md"><strong>English (UK)</strong></a> ·
+  <a href="./help-center.pt.md">Português</a> ·
+  <a href="./help-center.zh.md">繁體中文</a> ·
+  <a href="../README.md">Repository Home</a>
+</p>
 
-# Help Center
+<p align="center">
+  <img src="../assets/readme/help-banner.en.png" alt="OneDirect Help Center banner" width="100%" />
+</p>
 
-<hr>
-
-Safe-use guidance, offline help, and GitHub feedback instructions.
-
-![Version 1.0](https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square) ![Effective: 2026-12-15](https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square) ![Jurisdiction: Macau SAR](https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square) ![Governing: EN & PT](https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square)
-
-[English](./help-center.en.md) · [Português](./help-center.pt.md) · [繁體中文](./help-center.zh.md) · [Repository Home](../README.md)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.0-0b0d10?style=flat-square" alt="Version 1.0" />
+  <img src="https://img.shields.io/badge/Effective%3A-2026--12--15-1457d9?style=flat-square" alt="Effective: 2026-12-15" />
+  <img src="https://img.shields.io/badge/Jurisdiction-Macau%20SAR-343a43?style=flat-square" alt="Jurisdiction: Macau SAR" />
+  <img src="https://img.shields.io/badge/Governing-EN%20%26%20PT-0c3fa6?style=flat-square" alt="Governing: EN &amp; PT" />
+</p>
 
 <div class="legal-content markdown-document" markdown="1">
 
@@ -378,7 +382,7 @@ General user support, including help with navigation, offline catalogues, and pr
 
 **8.4 Legal documents**
 
-Read the [Terms of Service](../legal/terms-of-service.en.md), [Privacy Policy](../legal/privacy-policy.en.md), and [Open Source Licences and Public Data Attribution](../legal/licenses-and-data.en.md) before relying on the Service.
+Read the [User Policy](../legal/terms-of-service.en.md), [Privacy Policy](../legal/privacy-policy.en.md), and [Open Source Licences and Public Data Attribution](../legal/licenses-and-data.en.md) before relying on the Service.
 
 **8.5 Governing language and jurisdiction**
 
