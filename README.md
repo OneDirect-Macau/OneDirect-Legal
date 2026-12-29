@@ -60,6 +60,7 @@ Each entry page links only to content in its own language. All Markdown files ar
 │   │   └── suggestion.yml
 │   └── workflows/
 │       ├── block-local-review-export.yml
+│       ├── legal-ci.yml
 │       └── update-copyright-year.yml
 ├── _layouts/
 │   └── default.html
@@ -206,7 +207,7 @@ The original Legal and Help Center templates, layouts, stylesheets, scripts, and
 
 The copyright year is checked automatically each 1 January by [`.github/workflows/update-copyright-year.yml`](.github/workflows/update-copyright-year.yml), which can also be run manually from GitHub Actions. Because `main` is protected, the workflow opens a maintenance issue instead of pushing directly; the annual update then goes through a reviewed pull request and Legal publication CI.
 
-The local-only review export `review/all-policies-plain.md` is ignored by Git. The required check in [`.github/workflows/block-local-review-export.yml`](.github/workflows/block-local-review-export.yml) rejects any pull request that tries to add, modify, or delete that file.
+The local-only review export `review/all-policies-plain.md` is ignored by Git. The required check in [`.github/workflows/legal-ci.yml`](.github/workflows/legal-ci.yml) rejects any pull request that tries to add, modify, or delete that file.
 
 Copyright 2026 OneDirect
 
