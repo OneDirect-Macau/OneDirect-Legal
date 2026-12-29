@@ -1,4 +1,4 @@
-name: Update copyright year
+name: Check copyright year
 
 on:
   schedule:
@@ -6,30 +6,48 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+  issues: write
 
 jobs:
-  update-copyright-year:
+  check-copyright-year:
+    name: Check copyright year
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
 
-      - name: Update copyright notices
+      - name: Open a maintenance issue when notices are stale
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
         run: |
           set -euo pipefail
           year="$(date -u +%Y)"
-          mapfile -t files < <(git ls-files -- '*.md' 'LICENSE' '_layouts/default.html')
-          perl -CSD -pi -e "s/Copyright [0-9]{4} OneDirect/Copyright ${year} OneDirect/g" "${files[@]}"
+          stale=0
+          while IFS= read -r file; do
+            while IFS= read -r notice; do
+              if [[ "$notice" != *"Copyright ${year} OneDirect"* ]]; then
+                echo "::error file=${file}::${notice}"
+                stale=1
+              fi
+            done < <(grep -oE 'Copyright [0-9]{4} OneDirect' "$file" | sort -u || true)
+          done < <(git ls-files -- '*.md' 'LICENSE' '_layouts/default.html')
 
-          if git diff --quiet; then
-            echo "Copyright year is already ${year}."
+          if [[ "$stale" -eq 0 ]]; then
+            echo "Copyright notices already use ${year}."
             exit 0
           fi
 
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- "${files[@]}"
-          git commit -m "chore: update copyright year to ${year}"
-          git push
+          title="chore: update copyright year to ${year}"
+          existing="$(gh issue list --repo "$REPOSITORY" --state open --search "${title} in:title" --json number --jq '.[0].number // empty')"
+          if [[ -n "$existing" ]]; then
+            echo "Maintenance issue #${existing} already tracks the ${year} update."
+            exit 0
+          fi
+
+          gh issue create --repo "$REPOSITORY" --title "$title" --body "The scheduled copyright check found notices that do not use ${year}. Protected main cannot be updated by a bot; please open a reviewed pull request and run the Legal publication CI."
