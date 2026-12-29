@@ -1,7 +1,7 @@
 name: Block local policy review export
 
 on:
-  pull_request_target:
+  pull_request:
     branches:
       - main
     types:
@@ -23,11 +23,10 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          REPOSITORY: ${{ github.repository }}
+          PR_URL: ${{ github.event.pull_request.url }}
         run: |
           set -euo pipefail
-          files="$(gh api --paginate "repos/${REPOSITORY}/pulls/${PR_NUMBER}/files" --jq '.[].filename')"
+          files="$(gh api --paginate "${PR_URL}/files" | jq -r '.[].filename')"
           if printf '%s\n' "${files}" | grep -Fxq 'review/all-policies-plain.md'; then
             echo "::error file=review/all-policies-plain.md::review/all-policies-plain.md is local-only and cannot be included in a pull request."
             exit 1
